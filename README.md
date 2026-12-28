@@ -61,7 +61,7 @@ python compare_ccms_esp32.py
 
 ## How to Test
 
-1. Get your 14-digit reference number from the CCMS portal (https://ccms.pitc.com.pk/FeederDetails)
+1. Get your 14-digit reference number from your electricity bill
 2. Run the monitor with your reference: `python ccms_feeder_monitor.py --reference YOUR_REF --interval 300`
 3. Flash the ESP8266 and set its WiFi + server URL
 4. After heartbeats are flowing, run `python compare_ccms_esp32.py` to compare real outages vs CCMS schedule

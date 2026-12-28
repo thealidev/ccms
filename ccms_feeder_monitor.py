@@ -208,7 +208,7 @@ class CCMSMonitor:
 
 def main():
     parser = argparse.ArgumentParser(description="CCMS Feeder Blackout Monitor")
-    parser.add_argument("--reference", help="14-digit reference number from CCMS portal")
+    parser.add_argument("--reference", help="14-digit reference number from your electricity bill")
     parser.add_argument("--feeder", help="6-digit feeder code from CCMS portal")
     parser.add_argument("--interval", type=int, default=300,
                         help="Poll interval in seconds (default: 300)")
